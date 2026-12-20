@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f151d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmM1OTc5OGVkLWE1NzktNDU3Yi04ODgzLTMzMDRmZGMyZTg1MwAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoGRZOiSyK4KMX6AntrSNibgAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6M2VhY2E1YzYtMDIwYy00YmFmLWJhNDctZDMyYzBmYmNjYWQ5bHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaDVy7XT/5bdkQSohl168xQMAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIKvEaCaCIxXOCtGqSeCAgchYm3/hOF95PGylXbscUT5LpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2j3/P1ojjaEgEyPcznwalBOAAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFggsClDJ/JpQzcUN4soLTiklRJzrsnm8i0+ii9tNAGZj1BkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpjNTk3OThlZC1hNTc5LTQ1N2ItODg4My0zMzA0ZmRjMmU4NTMvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDpjOTNhOGQ0Yy1iOGQ2LTQwYTktYTZmZS00ZDdiZDEyZGJjZjJyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggq8RoJoIjFc4K0apJ4ICByFibf+E4X3k8bKVduxxRPkuiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIH/73NpP7HRhMJYs8hxIItwjGo6a7SgU/eU6doNV86XRomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIOgVmwT0+HvKxd+L931L/oPdAk+xDUzGx3M/lfVPC6qBdGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WEBRa14qyBKGqSGFYiyqrklESo7T4UlaklauUFmFnKq4OQlMaYAhezrKKQ7Y5UEcl8xS/6ZthGIUHqO/8PbzPw5jxuWKWAAAAoxJREFUeJzt3bFJBFEUQFFXzDcytAFBEGsQ27ADE+swsQPbEGsQQbAeg5XJHHGv7PyRc6IJNvjB5bnqH95me3p2BPs6XvoArJuASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiOVn6AHx5frjYPdzcvy97kl8xgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkG/vCDmm6s7GHMa95mEAkAiIREImASAREIiASAZF4rWfO5dPd7uHt9nHZkwzLBCIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRrO86x8f11e7h/OV12ZNwZAIRCYhEQCTr+w7056Z7q3t8xlVXE4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiGTQG4nTqxd7fMbbGodkApEIiERAJAIiERCJgEgERCIgkkH/kPhfzWxenhY6j7md+TsmEImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIXGkdxbpusk5MIBIBkfgRNrc0btozZ7Hcd0wgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIZND/hc2sK5g2HFhpMAITiERAJAIiERCJgEgERDLor/GDcJP1RyYQiYBIBEQiIBIBkQiIREAkAiIREImASDbb07Olz8CKmUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIJDIkoLpWmYTkAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAWfmNhQlgAABZ+anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFlhqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOmM1OTc5OGVkLWE1NzktNDU3Yi04ODgzLTMzMDRmZGMyZTg1MwAAAAOTanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuGp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoGRZOiSyK4KMX6AntrSNibgAAAGxjYm9yo2lkYzpmb3JtYXRpaW1hZ2UvcG5namluc3RhbmNlSUR4LHhtcDppaWQ6M2VhY2E1YzYtMDIwYy00YmFmLWJhNDctZDMyYzBmYmNjYWQ5bHJlbGF0aW9uc2hpcGhwYXJlbnRPZgAAAeJqdW1iAAAAQWp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuYWN0aW9ucy52MgAAAAAYYzJzaDVy7XT/5bdkQSohl168xQMAAAGZY2JvcqJnYWN0aW9uc4KiZmFjdGlvbmtjMnBhLm9wZW5lZGpwYXJhbWV0ZXJzoWtpbmdyZWRpZW50c4GiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIKvEaCaCIxXOCtGqSeCAgchYm3/hOF95PGylXbscUT5LpGZhY3Rpb254HWNvbS5hbnRocm9waWMuY2xhdWRlLnByb3ZpZGVkanBhcmFtZXRlcnOheB9jb20uYW50aHJvcGljLm9yaWdpbi1jb25maWRlbmNlZ3Vua25vd25rZGVzY3JpcHRpb254ZkNsYXVkZSBwcm92aWRlZCB0aGlzIGZpbGUgYXQgdGhlIHJlcXVlc3Qgb2YgYSB1c2VyIGFuZCBtYXkgaGF2ZSBjcmVhdGVkIG9yIG1vZGlmaWVkIHRoZSBmaWxlIGNvbnRlbnRzLm1zb2Z0d2FyZUFnZW50oWRuYW1lZkNsYXVkZXJhbGxBY3Rpb25zSW5jbHVkZWT1AAAAyGp1bWIAAABAanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5oYXNoLmRhdGEAAAAAGGMyc2j3/P1ojjaEgEyPcznwalBOAAAAgGNib3KlY2FsZ2ZzaGEyNTZjcGFkTQAAAAAAAAAAAAAAAABkaGFzaFggsClDJ/JpQzcUN4soLTiklRJzrsnm8i0+ii9tNAGZj1BkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQYIWZsZW5ndGgZFooAAAI+anVtYgAAACdqdW1kYzJjbAARABCAAACqADibcQNjMnBhLmNsYWltLnYyAAAAAg9jYm9ypWNhbGdmc2hhMjU2aXNpZ25hdHVyZXhNc2VsZiNqdW1iZj0vYzJwYS91cm46YzJwYTpjNTk3OThlZC1hNTc5LTQ1N2ItODg4My0zMzA0ZmRjMmU4NTMvYzJwYS5zaWduYXR1cmVqaW5zdGFuY2VJRHgseG1wOmlpZDpjOTNhOGQ0Yy1iOGQ2LTQwYTktYTZmZS00ZDdiZDEyZGJjZjJyY3JlYXRlZF9hc3NlcnRpb25zg6JjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggq8RoJoIjFc4K0apJ4ICByFibf+E4X3k8bKVduxxRPkuiY3VybHgqc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5hY3Rpb25zLnYyZGhhc2hYIH/73NpP7HRhMJYs8hxIItwjGo6a7SgU/eU6doNV86XRomN1cmx4KXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaGFzaC5kYXRhZGhhc2hYIOgVmwT0+HvKxd+L931L/oPdAk+xDUzGx3M/lfVPC6qBdGNsYWltX2dlbmVyYXRvcl9pbmZvo2RuYW1lb0FudGhyb3BpYyBGaWxlc2d2ZXJzaW9uZTEuMC4wa3NwZWNWZXJzaW9uZTIuNC4wAAAQOGp1bWIAAAAoanVtZGMyY3MAEQAQgAAAqgA4m3EDYzJwYS5zaWduYXR1cmUAAAAQCGNib3LShFkCEqIBJhghWQIKMIICBjCCAY2gAwIBAgIUQOWgCu7COdC+uIP6BkIFPWdVEwAwCgYIKoZIzj0EAwMwSTEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxLjAsBgNVBAMTJUFudGhyb3BpYyBDb250ZW50IENyZWRlbnRpYWxzIFJvb3QgQ0EwHhcNMjYwODA3MTg0MzU2WhcNMjgwODA2MTk0MzU2WjBEMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEpMCcGA1UEAxMgQW50aHJvcGljIENsYXVkZSBDb250ZW50IFNpZ25pbmcwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASYegpry1AYBRTVNL1CpTlbROnY3dey+UrsF9C3phYrATN3ZHf93Mo8RQN0KOUuOn19P4oWNFWe5n2/She9N7eTo1gwVjAOBgNVHQ8BAf8EBAMCB4AwFQYDVR0lBA4wDAYKKwYBBAGD6F4CATAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFM5R4gSBTmRbI/jjxM+aPpzB11zCMAoGCCqGSM49BAMDA2cAMGQCMDFzHRSeAXrSy1WOzkbhPZ6Km2wGTmZ/2gK18k8BQGXyqz88Rdrz6CTX9flAnYNVxgIwcF9c3fVhqmJKpi+UhasNUMko69cyX6STPfta3Q8EjyzDjzoyrol46FP6VFHhvUcJoWNwYWRZDZ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD2WEBRa14qyBKGqSGFYiyqrklESo7T4UlaklauUFmFnKq4OQlMaYAhezrKKQ7Y5UEcl8xS/6ZthGIUHqO/8PbzPw5jxuWKWAAAAoxJREFUeJzt3bFJBFEUQFFXzDcytAFBEGsQ27ADE+swsQPbEGsQQbAeg5XJHHGv7PyRc6IJNvjB5bnqH95me3p2BPs6XvoArJuASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiOVn6AHx5frjYPdzcvy97kl8xgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkG/vCDmm6s7GHMa95mEAkAiIREImASAREIiASAZF4rWfO5dPd7uHt9nHZkwzLBCIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRrO86x8f11e7h/OV12ZNwZAIRCYhEQCTr+w7056Z7q3t8xlVXE4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiGTQG4nTqxd7fMbbGodkApEIiERAJAIiERCJgEgERCIgkkH/kPhfzWxenhY6j7md+TsmEImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIXGkdxbpusk5MIBIBkfgRNrc0btozZ7Hcd0wgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIZND/hc2sK5g2HFhpMAITiERAJAIiERCJgEgERDLor/GDcJP1RyYQiYBIBEQiIBIBkQiIREAkAiIREImASDbb07Olz8CKmUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERPIJDIkoLpWmYTkAAAAASUVORK5CYII=">
+<title>Trade Journal</title>
+<style>
+:root{--bg:#0f151d;--sf:#17202c;--sf2:#1f2b3a;--ln:#2b394b;--tx:#e8edf3;--mu:#8795a8;--gold:#c9a24a;--win:#3fb68b;--loss:#e5594f;--be:#8795a8}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px}
+body{padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom))}
+body.lock{overflow:hidden}
+.wm{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;font-size:21vw;letter-spacing:.12em;color:rgba(232,237,243,.028);transform:rotate(-20deg);pointer-events:none;user-select:none;z-index:0;white-space:nowrap}
+header,main,nav,.fab{position:relative;z-index:1}
+header{padding:22px 18px 6px}
+header h1{margin:0;font-family:Georgia,serif;font-size:26px;font-weight:700;letter-spacing:.01em}
+header p{margin:4px 0 0;color:var(--mu);font-size:13px}
+header .rule{width:42px;height:3px;background:var(--gold);margin-top:12px;border-radius:2px}
+main{padding:8px 16px}
+input,select,textarea,button{font:inherit;color:inherit}
+input,select,textarea{width:100%;background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:11px 12px;outline:none}
+input:focus,select:focus,textarea:focus,button:focus-visible{border-color:var(--gold);box-shadow:0 0 0 2px rgba(201,162,74,.25)}
+textarea{min-height:84px;resize:vertical}
+.chips{display:flex;gap:8px;margin:10px 0 14px;overflow-x:auto}
+.chip{background:transparent;border:1px solid var(--ln);border-radius:20px;padding:6px 14px;color:var(--mu);white-space:nowrap}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#16120a;font-weight:600}
+.card{background:rgba(23,32,44,.8);border:1px solid var(--ln);border-left:4px solid var(--be);border-radius:14px;padding:12px;margin-bottom:12px}
+.card.Win{border-left-color:var(--win)}.card.Loss{border-left-color:var(--loss)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pair{font-family:Georgia,serif;font-size:19px;font-weight:700}
+.side{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;margin-left:8px;background:var(--sf2)}
+.side.Buy{color:var(--win)}.side.Sell{color:var(--loss)}
+.meta{color:var(--mu);font-size:12.5px;margin-top:2px}
+.pnl{font-weight:700;font-size:17px}.pnl.p{color:var(--win)}.pnl.n{color:var(--loss)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.th{position:relative;aspect-ratio:16/10;border-radius:9px;overflow:hidden;background:var(--sf2);border:1px solid var(--ln)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th span{position:absolute;left:6px;bottom:6px;font-size:11px;font-weight:700;background:rgba(15,21,29,.82);padding:2px 7px;border-radius:5px}
+.empty{text-align:center;color:var(--mu);padding:46px 20px;line-height:1.6}
+.empty b{display:block;color:var(--tx);font-family:Georgia,serif;font-size:19px;margin-bottom:6px}
+.fab{position:fixed;right:18px;bottom:calc(86px + env(safe-area-inset-bottom));background:var(--gold);color:#16120a;border:0;border-radius:28px;padding:14px 20px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.45);z-index:5}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:rgba(15,21,29,.96);border-top:1px solid var(--ln);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;background:none;border:0;padding:14px 0;color:var(--mu);font-weight:600}
+nav button.on{color:var(--gold);box-shadow:inset 0 2px 0 var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:rgba(23,32,44,.8);border:1px solid var(--ln);border-radius:14px;padding:14px}
+.stat small{color:var(--mu);display:block;margin-bottom:6px}
+.stat b{font-family:Georgia,serif;font-size:24px}
+.btn{width:100%;border:0;border-radius:12px;padding:13px;font-weight:700;background:var(--gold);color:#16120a;margin-top:10px}
+.btn.alt{background:var(--sf2);color:var(--tx);border:1px solid var(--ln)}
+.btn.danger{background:transparent;color:var(--loss);border:1px solid var(--loss)}
+.note{color:var(--mu);line-height:1.6;margin:6px 0 14px}
+#sheet{position:fixed;inset:0;background:var(--bg);z-index:20;overflow-y:auto;display:none;padding:env(safe-area-inset-top) 16px calc(30px + env(safe-area-inset-bottom))}
+#sheet.open{display:block}
+#sheet .top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+#sheet h2{margin:0;font-family:Georgia,serif;font-size:22px}
+.x{background:var(--sf2);border:1px solid var(--ln);border-radius:20px;padding:7px 14px}
+label{display:block;color:var(--mu);font-size:12.5px;margin:14px 0 6px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.seg button{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:11px;font-weight:600;color:var(--mu)}
+.seg button.on{color:#16120a;border-color:transparent}
+.seg .Buy.on,.seg .Win.on{background:var(--win)}.seg .Sell.on,.seg .Loss.on{background:var(--loss)}.seg .Break-even.on{background:var(--be)}
+.f3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.pick{aspect-ratio:16/10;border:1.5px dashed var(--ln);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--mu);overflow:hidden;background:var(--sf);text-align:center;font-size:13px;padding:6px}
+.pick img{width:100%;height:100%;object-fit:cover}
+.big{width:100%;border-radius:12px;border:1px solid var(--ln);margin-top:8px;display:block}
+#viewer{position:fixed;inset:0;background:#000;z-index:40;display:none;align-items:center;justify-content:center}
+#viewer.open{display:flex}#viewer img{max-width:100%;max-height:100%}
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dl div{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:10px}
+.dl small{color:var(--mu);display:block}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--sf2);border:1px solid var(--gold);padding:10px 16px;border-radius:20px;z-index:50}
+</style></head>
+<body>
+<div class="wm" aria-hidden="true">ADVISOR</div>
+<header><h1>Trade Journal</h1><p id="sub"></p><div class="rule"></div></header>
+<main id="main"></main>
+<button class="fab" id="add">+ New trade</button>
+<nav><button data-t="journal" class="on">Journal</button><button data-t="stats">Stats</button><button data-t="backup">Backup</button></nav>
+<div id="sheet"></div>
+<div id="viewer"><img alt=""></div>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let db,trades=[],tab='journal',flt='all',q='',cur=null,imgs={before:'',after:''},side='Buy',res='Win';
+const openDB=()=>new Promise((ok,no)=>{const r=indexedDB.open('advisor-journal',1);r.onupgradeneeded=()=>r.result.createObjectStore('trades',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const tx=(m,f)=>new Promise((ok,no)=>{const t=db.transaction('trades',m);const o=f(t.objectStore('trades'));t.oncomplete=()=>ok(o&&o.result);t.onerror=()=>no(t.error)});
+const load=async()=>{trades=(await tx('readonly',s=>s.getAll())).sort((a,b)=>b.date.localeCompare(a.date))};
+const sg=n=>(n>0?'+':n<0?'-':'')+Math.abs(n).toFixed(2);
+const fd=d=>new Date(d).toLocaleString([],{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)};
+
+function render(){
+  $('#sub').textContent=trades.length+(trades.length===1?' trade':' trades')+' recorded';
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+  $('#add').style.display=tab==='journal'?'':'none';
+  const m=$('#main');
+  if(tab==='journal'){
+    m.innerHTML=`<input id="q" placeholder="Search pair or notes" value="${esc(q)}"><div class="chips">${['all','Win','Loss','Break-even'].map(f=>`<button class="chip ${flt===f?'on':''}" data-f="${f}">${f==='all'?'All':f}</button>`).join('')}</div><div id="lst"></div>`;
+    paint();
+  }else if(tab==='stats')m.innerHTML=stats();
+  else m.innerHTML=`<p class="note">Your trades and chart images are saved inside this app on your phone. Export a backup regularly, and always before clearing Chrome data or changing phones.</p><button class="btn" id="exp">Export backup</button><button class="btn alt" id="imp">Import backup</button><input type="file" id="impf" accept=".json,application/json" hidden>`;
+}
+function paint(){
+  const t=trades.filter(x=>(flt==='all'||x.result===flt)&&(!q||(x.pair+' '+x.notes).toLowerCase().includes(q.toLowerCase())));
+  $('#lst').innerHTML=t.length?t.map(x=>`<div class="card ${x.result}" data-id="${x.id}"><div class="row"><div><span class="pair">${esc(x.pair)}</span><span class="side ${x.side}">${x.side}</span><div class="meta">${fd(x.date)}</div></div><div class="pnl ${x.pnl>0?'p':x.pnl<0?'n':''}">${sg(+x.pnl||0)}</div></div>${x.before||x.after?`<div class="thumbs"><div class="th">${x.before?`<img src="${x.before}" alt="">`:''}<span>Before</span></div><div class="th">${x.after?`<img src="${x.after}" alt="">`:''}<span>After</span></div></div>`:''}</div>`).join(''):`<div class="empty"><b>${trades.length?'No matching trades':'Your journal is empty'}</b>${trades.length?'Try a different search or filter.':'Tap "New trade" to record your first trade with its before and after charts.'}</div>`;
+}
+function stats(){
+  if(!trades.length)return `<div class="empty"><b>No statistics yet</b>Record a few trades and your results will appear here.</div>`;
+  const w=trades.filter(t=>t.result==='Win'),l=trades.filter(t=>t.result==='Loss'),net=trades.reduce((a,t)=>a+(+t.pnl||0),0);
+  const gw=w.reduce((a,t)=>a+(+t.pnl||0),0),gl=Math.abs(l.reduce((a,t)=>a+(+t.pnl||0),0));
+  const bp={};trades.forEach(t=>bp[t.pair]=(bp[t.pair]||0)+(+t.pnl||0));
+  const pr=Object.entries(bp).sort((a,b)=>b[1]-a[1]);
+  const S=(k,v,c='')=>`<div class="stat"><small>${k}</small><b class="${c}" style="${c==='p'?'color:var(--win)':c==='n'?'color:var(--loss)':''}">${v}</b></div>`;
+  return `<div class="grid">${S('Total trades',trades.length)}${S('Win rate',Math.round(w.length/trades.length*100)+'%')}${S('Net result',sg(net),net>0?'p':net<0?'n':'')}${S('Profit factor',gl?(gw/gl).toFixed(2):w.length?'∞':'0')}${S('Average win',w.length?sg(gw/w.length):'0')}${S('Average loss',l.length?sg(-gl/l.length):'0')}${S('Best pair',esc(pr[0][0]))}${S('Weakest pair',esc(pr[pr.length-1][0]))}</div>`;
+}
+function sheet(h){$('#sheet').innerHTML=h;$('#sheet').classList.add('open');document.body.classList.add('lock');$('#sheet').scrollTop=0}
+function closeSheet(){$('#sheet').classList.remove('open');document.body.classList.remove('lock');cur=null}
+function detail(id){
+  const x=trades.find(t=>t.id===id);if(!x)return;cur=x;
+  sheet(`<div class="top"><h2>${esc(x.pair)} <span class="side ${x.side}">${x.side}</span></h2><button class="x" data-a="close">Close</button></div>
+  <div class="meta">${fd(x.date)}</div>
+  <div class="dl"><div><small>Result</small><b>${x.result}</b></div><div><small>Profit / loss</small><b>${sg(+x.pnl||0)}</b></div><div><small>Entry</small>${esc(x.entry)||'-'}</div><div><small>Lot size</small>${esc(x.lots)||'-'}</div><div><small>Stop loss</small>${esc(x.sl)||'-'}</div><div><small>Take profit</small>${esc(x.tp)||'-'}</div></div>
+  ${x.notes?`<label>Notes and lessons</label><div class="note" style="white-space:pre-wrap;color:var(--tx)">${esc(x.notes)}</div>`:''}
+  ${x.before?`<label>Before</label><img class="big" data-v="before" src="${x.before}" alt="Chart before the trade">`:''}
+  ${x.after?`<label>After</label><img class="big" data-v="after" src="${x.after}" alt="Chart after the trade">`:''}
+  <button class="btn alt" data-a="edit">Edit trade</button><button class="btn danger" data-a="del">Delete trade</button>`);
+}
+function form(x){
+  cur=x||null;imgs={before:x?.before||'',after:x?.after||''};side=x?.side||'Buy';res=x?.result||'Win';
+  const d=x?.date||new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,16);
+  sheet(`<div class="top"><h2>${x?'Edit trade':'New trade'}</h2><button class="x" data-a="close">Cancel</button></div>
+  <label>Date and time</label><input type="datetime-local" id="f-date" value="${d}">
+  <label>Pair or market</label><input id="f-pair" list="pairs" placeholder="e.g. XAUUSD" value="${esc(x?.pair)}"><datalist id="pairs"><option>XAUUSD<option>EURUSD<option>GBPUSD<option>USDJPY<option>USDCHF<option>AUDUSD<option>USDCAD<option>NZDUSD<option>GBPJPY</datalist>
+  <label>Direction</label><div class="seg" id="s-side"><button class="Buy ${side==='Buy'?'on':''}" data-s="Buy">Buy</button><button class="Sell ${side==='Sell'?'on':''}" data-s="Sell">Sell</button></div>
+  <div class="f3"><div><label>Entry</label><input id="f-entry" inputmode="decimal" value="${esc(x?.entry)}"></div><div><label>Stop loss</label><input id="f-sl" inputmode="decimal" value="${esc(x?.sl)}"></div><div><label>Take profit</label><input id="f-tp" inputmode="decimal" value="${esc(x?.tp)}"></div></div>
+  <label>Lot size</label><input id="f-lots" inputmode="decimal" value="${esc(x?.lots)}">
+  <label>Result</label><div class="seg" id="s-res">${['Win','Loss','Break-even'].map(r=>`<button class="${r} ${res===r?'on':''}" data-r="${r}">${r}</button>`).join('')}</div>
+  <label>Profit / loss (use - for a loss)</label><input id="f-pnl" inputmode="decimal" value="${esc(x?.pnl)}">
+  <label>Chart before the trade</label><label class="pick" id="p-before" for="i-before"></label><input type="file" id="i-before" accept="image/*" hidden>
+  <label>Chart after the trade</label><label class="pick" id="p-after" for="i-after"></label><input type="file" id="i-after" accept="image/*" hidden>
+  <label>Notes and lessons</label><textarea id="f-notes" placeholder="Why did you take this trade? What did you learn?">${esc(x?.notes)}</textarea>
+  <button class="btn" data-a="save">Save trade</button>`);
+  prev('before');prev('after');
+}
+function prev(k){const p=$('#p-'+k);if(p)p.innerHTML=imgs[k]?`<img src="${imgs[k]}" alt="">`:'Tap to add screenshot'}
+function pick(k,file){
+  if(!file)return;const r=new FileReader();
+  r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,1280/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);imgs[k]=c.toDataURL('image/jpeg',.75);prev(k)};im.src=r.result};r.readAsDataURL(file);
+}
+async function save(){
+  const pair=$('#f-pair').value.trim().toUpperCase();
+  if(!pair){toast('Enter the pair or market');$('#f-pair').focus();return}
+  const t={id:cur?.id||String(Date.now()),date:$('#f-date').value||new Date().toISOString().slice(0,16),pair,side,entry:$('#f-entry').value,sl:$('#f-sl').value,tp:$('#f-tp').value,lots:$('#f-lots').value,result:res,pnl:$('#f-pnl').value,notes:$('#f-notes').value.trim(),before:imgs.before,after:imgs.after};
+  try{await tx('readwrite',s=>s.put(t));await load();closeSheet();render();toast('Trade saved')}
+  catch(e){toast('Could not save. Phone storage may be full.')}
+}
+async function exportData(){
+  const blob=new Blob([JSON.stringify({app:'trade-journal',version:1,exported:new Date().toISOString(),trades})],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='trade-journal-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();toast('Backup file created');
+}
+async function importData(f){
+  try{const d=JSON.parse(await f.text());if(!Array.isArray(d.trades))throw 0;
+    await tx('readwrite',s=>{d.trades.forEach(t=>t&&t.id&&s.put(t))});await load();render();toast(d.trades.length+' trades imported')}
+  catch(e){toast('That file is not a valid backup')}
+}
+document.addEventListener('click',async e=>{
+  const g=s=>e.target.closest(s);let el;
+  if(el=g('nav button')){tab=el.dataset.t;render()}
+  else if(g('#add'))form();
+  else if(el=g('.chip')){flt=el.dataset.f;render()}
+  else if(el=g('.card')){detail(el.dataset.id)}
+  else if(el=g('[data-a]')){const a=el.dataset.a;
+    if(a==='close')closeSheet();
+    else if(a==='save')save();
+    else if(a==='edit')form(cur);
+    else if(a==='del'&&confirm('Delete this trade and its images?')){await tx('readwrite',s=>s.delete(cur.id));await load();closeSheet();render();toast('Trade deleted')}}
+  else if(el=g('[data-s]')){side=el.dataset.s;document.querySelectorAll('#s-side button').forEach(b=>b.classList.toggle('on',b.dataset.s===side))}
+  else if(el=g('[data-r]')){res=el.dataset.r;document.querySelectorAll('#s-res button').forEach(b=>b.classList.toggle('on',b.dataset.r===res))}
+  else if(el=g('[data-v]')){$('#viewer img').src=el.src;$('#viewer').classList.add('open')}
+  else if(g('#viewer'))$('#viewer').classList.remove('open');
+  else if(g('#exp'))exportData();
+  else if(g('#imp'))$('#impf').click();
+});
+document.addEventListener('input',e=>{if(e.target.id==='q'){q=e.target.value;paint()}});
+document.addEventListener('change',e=>{
+  if(e.target.id==='i-before')pick('before',e.target.files[0]);
+  if(e.target.id==='i-after')pick('after',e.target.files[0]);
+  if(e.target.id==='impf'&&e.target.files[0])importData(e.target.files[0]);
+});
+(async()=>{
+  try{db=await openDB();await load()}catch(e){toast('Storage is unavailable in this browser')}
+  render();
+  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script>
+</body></html>
